@@ -20,13 +20,15 @@
     return true;
   }
 
-  if (!assertElement(recipesContainer, '#recipes-container') ||
+  if (!assertElement(signatureSection, '#signature') ||
+      !assertElement(recipesContainer, '#recipes-container') ||
       !assertElement(addRecipeBtn, '#add-recipe') ||
       !assertElement(removeLastBtn, '#remove-last-recipe') ||
       !assertElement(themeToggleBtn, '#theme-toggle') ||
       !assertElement(toggleRecipesBtn, '#toggle-recipes')) {
     return;
   }
+
 
   console.log('Найдено заголовков секций:', allSectionTitles.length);
 
